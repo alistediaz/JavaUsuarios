@@ -4,7 +4,7 @@ Pasos para ejecutar el proyecto
 
 ### 1.- Clonar el Repositorio ###
 
-* git clone https://[tu usuario bitbucket]@bitbucket.org/deletionzone/registro-de-usuarios.git
+* git clone https://github.com/alistediaz/JavaUsuarios.git
 
 
 
