@@ -6,16 +6,16 @@ public class ErrorStruct {
 
 	LocalDateTime timestamp;
 	int codigo;
-	String detail;
+	String mensaje;
 	
 	public ErrorStruct() {
 	}
 
 	
-	public ErrorStruct(int codigo, String detail) {
+	public ErrorStruct(int codigo, String mensaje) {
 		this.timestamp = LocalDateTime.now();
 		this.codigo = codigo;
-		this.detail = detail;
+		this.mensaje = mensaje;
 	}
 
 
@@ -35,12 +35,12 @@ public class ErrorStruct {
 		this.codigo = codigo;
 	}
 
-	public String getDetail() {
-		return detail;
+	public String getMensaje() {
+		return mensaje;
 	}
 
-	public void setDetail(String detail) {
-		this.detail = detail;
+	public void setMensaje(String mensaje) {
+		this.mensaje = mensaje;
 	}
 
 }

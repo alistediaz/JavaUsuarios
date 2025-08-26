@@ -10,7 +10,7 @@ group = 'com.mario'
 version = '0.0.1'
 
 java {
-	sourceCompatibility = '1.8'
+	sourceCompatibility = "1.9"
 }
 
 repositories {
@@ -55,3 +55,4 @@ tasks.named('asciidoctor') {
 	inputs.dir snippetsDir
 	dependsOn test
 }
+targetCompatibility = JavaVersion.VERSION_1_9

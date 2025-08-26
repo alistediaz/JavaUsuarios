@@ -11,7 +11,7 @@ public class ValidacionException extends Exception {
 	private List<ErrorStruct> error = new ArrayList<>();
 
 	public ValidacionException(List<ErrorStruct> error){
-		super(error.get(0).getDetail());
+		super(error.get(0).getMensaje());
 		this.setError(error);
 	}
 

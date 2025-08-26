@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.ResponseBody;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.mario.usuarios.classes.Error;
+import com.mario.usuarios.classes.ErrorList;
 import com.mario.usuarios.exceptions.ValidacionException;
 import com.mario.usuarios.model.Usuario;
 
@@ -23,9 +23,9 @@ public class RegistroController {
     }
     
 	@ExceptionHandler(ValidacionException.class)
-	public @ResponseBody Error handleValidacionException(Exception ex){
-		Error error = new Error();
-		error.setError(((ValidacionException)ex).getError());
+	public @ResponseBody ErrorList handleValidacionException(Exception ex){
+		ErrorList error = new ErrorList();
+		error.setErrorList(((ValidacionException)ex).getError());
 		return error;
 	}
 }
